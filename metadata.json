@@ -1,0 +1,6 @@
+{
+  "name": "SASO Prime",
+  "description": "Enterprise IPTV Virtual Channel Platform (Pseudo Live Streaming SaaS) with 24/7 continuous streaming, custom schedules, and live ticker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
